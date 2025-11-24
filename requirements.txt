@@ -1,0 +1,5 @@
+requests
+requests-oauthlib
+pandas
+python-dateutil
+python-dotenv
